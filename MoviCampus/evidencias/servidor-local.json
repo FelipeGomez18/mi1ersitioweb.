@@ -1,0 +1,30 @@
+{
+  "fecha": "2026-12-13T23:47:34.131767+00:00",
+  "alcance": "Respuesta del servidor local incluido; comprobación técnica adicional.",
+  "resultados": [
+    {
+      "ruta": "/",
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 2189
+    },
+    {
+      "ruta": "/src/movicampus.js",
+      "http": 200,
+      "tipo": "text/javascript; charset=utf-8",
+      "bytes": 12005
+    },
+    {
+      "ruta": "/credentials.js",
+      "http": 200,
+      "tipo": "text/javascript; charset=utf-8",
+      "bytes": 1339
+    },
+    {
+      "ruta": "/styles.css",
+      "http": 200,
+      "tipo": "text/css; charset=utf-8",
+      "bytes": 19100
+    }
+  ]
+}

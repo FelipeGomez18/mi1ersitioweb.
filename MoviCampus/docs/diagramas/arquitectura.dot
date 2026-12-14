@@ -1,0 +1,25 @@
+digraph arquitectura {
+      graph [rankdir=TB,bgcolor=white,pad=0.15,nodesep=0.3,ranksep=0.45];
+      node [shape=box,style=rounded,fontname="DejaVu Sans",fontsize=11,color="#263238",margin=0.13];
+      edge [fontname="DejaVu Sans",fontsize=10,color="#455A64"];
+      interfaz [label="HTML y CSS\nEstructura y presentación"];
+      controlador [label="app.js\nEventos y navegación"];
+      aplicacion [label="AplicacionMoviCampus\nCoordina estado y servicios"];
+      rutas [label="ServicioRutas"];
+      favoritos [label="ServicioFavoritos"];
+      observaciones [label="ServicioObservaciones"];
+      repositorio [label="RepositorioLocal\nSerializar, guardar y revertir"];
+      storage [label="localStorage\nDatos del mismo navegador",shape=cylinder];
+      credenciales [label="GestorCredencialesLocales\nPBKDF2 y sal aleatoria"];
+      crypto [label="Web Crypto"];
+      interfaz -> controlador;
+      controlador -> aplicacion;
+      controlador -> credenciales;
+      credenciales -> crypto;
+      aplicacion -> rutas;
+      aplicacion -> favoritos;
+      aplicacion -> observaciones;
+      aplicacion -> repositorio;
+      repositorio -> storage;
+      {rank=same;rutas;favoritos;observaciones}
+    }

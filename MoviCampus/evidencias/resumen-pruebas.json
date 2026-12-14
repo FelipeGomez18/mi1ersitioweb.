@@ -1,0 +1,165 @@
+{
+  "fecha": "2026-12-13T23:11:09.488Z",
+  "entorno": "v24.24.0",
+  "alcance": "Pruebas automatizadas de dominio e integración con adaptadores; no son pruebas con personas.",
+  "pruebasPOO": 27,
+  "pruebasIntegracion": 11,
+  "total": 38,
+  "fallos": 0,
+  "casosPOO": [
+    {
+      "nombre": "POO01 - Ruta conserva copias independientes de los datos recibidos",
+      "resultado": "PASS"
+    },
+    {
+      "nombre": "POO02 - Origen y destino iguales se rechazan en el dominio",
+      "resultado": "PASS"
+    },
+    {
+      "nombre": "POO03 - La duración rechaza cero, fracciones y valores superiores a 480",
+      "resultado": "PASS"
+    },
+    {
+      "nombre": "POO04 - Una salida 24:00 no es una hora admitida",
+      "resultado": "PASS"
+    },
+    {
+      "nombre": "POO05 - Las paradas deben respetar los extremos del recorrido",
+      "resultado": "PASS"
+    },
+    {
+      "nombre": "POO06 - Las salidas se ordenan y se eliminan duplicados",
+      "resultado": "PASS"
+    },
+    {
+      "nombre": "POO07 - Estudiante y Administrador heredan de Usuario",
+      "resultado": "PASS"
+    },
+    {
+      "nombre": "POO08 - El mismo método de permisos responde según el tipo de usuario",
+      "resultado": "PASS"
+    },
+    {
+      "nombre": "POO09 - La búsqueda sin hora devuelve alternativas ordenadas por duración",
+      "resultado": "PASS"
+    },
+    {
+      "nombre": "POO10 - El límite horario es inclusivo para la salida 18:30",
+      "resultado": "PASS"
+    },
+    {
+      "nombre": "POO11 - Un horario sin alternativas produce una lista vacía",
+      "resultado": "PASS"
+    },
+    {
+      "nombre": "POO12 - Desactivar conserva el registro y lo retira de la consulta",
+      "resultado": "PASS"
+    },
+    {
+      "nombre": "POO13 - El favorito no se duplica al guardar dos veces",
+      "resultado": "PASS"
+    },
+    {
+      "nombre": "POO14 - Dos perfiles conservan conjuntos separados de favoritos",
+      "resultado": "PASS"
+    },
+    {
+      "nombre": "POO15 - Un invitado no puede registrar un favorito",
+      "resultado": "PASS"
+    },
+    {
+      "nombre": "POO16 - La observación conserva perfil, ruta y estado Pendiente",
+      "resultado": "PASS"
+    },
+    {
+      "nombre": "POO17 - Una descripción vacía o de más de 500 caracteres se rechaza",
+      "resultado": "PASS"
+    },
+    {
+      "nombre": "POO18 - Revisar una observación no cambia el horario de la ruta",
+      "resultado": "PASS"
+    },
+    {
+      "nombre": "POO19 - El perfil estudiante no puede revisar reportes",
+      "resultado": "PASS"
+    },
+    {
+      "nombre": "POO20 - Crear y editar conservan el identificador y dejan historial",
+      "resultado": "PASS"
+    },
+    {
+      "nombre": "POO21 - Un estudiante no puede crear rutas mediante el servicio",
+      "resultado": "PASS"
+    },
+    {
+      "nombre": "POO22 - Editar un identificador inexistente no crea una ruta",
+      "resultado": "PASS"
+    },
+    {
+      "nombre": "POO23 - La persistencia permite recuperar favoritos en otra instancia",
+      "resultado": "PASS"
+    },
+    {
+      "nombre": "POO24 - Una cuota agotada revierte rutas, historial y favoritos",
+      "resultado": "PASS"
+    },
+    {
+      "nombre": "POO25 - Los datos anteriores se recuperan bajo la misma clave",
+      "resultado": "PASS"
+    },
+    {
+      "nombre": "POO26 - Un JSON inválido permite iniciar con las rutas originales",
+      "resultado": "PASS"
+    },
+    {
+      "nombre": "POO27 - Los servicios siguen el estado actual después de reiniciar",
+      "resultado": "PASS"
+    }
+  ],
+  "casosIntegracion": [
+    {
+      "name": "Búsqueda por origen y destino devuelve 3 rutas activas",
+      "status": "PASS"
+    },
+    {
+      "name": "Filtro 18:25 devuelve MC-03 con salida 18:30",
+      "status": "PASS"
+    },
+    {
+      "name": "Filtro 23:59 no devuelve rutas",
+      "status": "PASS"
+    },
+    {
+      "name": "Error de cuota revierte la escritura y muestra un mensaje",
+      "status": "PASS"
+    },
+    {
+      "name": "Registro guarda una cuenta con sal y huella y sin contraseña en texto",
+      "status": "PASS"
+    },
+    {
+      "name": "No se admiten correos de prueba duplicados",
+      "status": "PASS"
+    },
+    {
+      "name": "Contraseña incorrecta no abre una sesión",
+      "status": "PASS"
+    },
+    {
+      "name": "Contraseña correcta recupera el mismo perfil local",
+      "status": "PASS"
+    },
+    {
+      "name": "Dos perfiles conservan favoritos independientes",
+      "status": "PASS"
+    },
+    {
+      "name": "Misma clave usa sales y huellas diferentes",
+      "status": "PASS"
+    },
+    {
+      "name": "Ruta inactiva se conserva pero no aparece en la búsqueda",
+      "status": "PASS"
+    }
+  ]
+}

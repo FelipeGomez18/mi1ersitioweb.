@@ -1,0 +1,14 @@
+digraph dominio {
+      graph [rankdir=BT, bgcolor=white, pad=0.15, nodesep=0.45, ranksep=0.55];
+      node [shape=record, fontname="DejaVu Sans", fontsize=11, color="#263238", margin=0.12];
+      edge [fontname="DejaVu Sans", fontsize=10, color="#455A64"];
+      Usuario [label="{Usuario|#datos: perfil local|+id\l+puedeGestionarRutas()\l+desde(datos)\l}"];
+      Estudiante [label="{Estudiante|hereda datos de Usuario|permisos de estudiante\l}"];
+      Administrador [label="{Administrador|hereda datos de Usuario|+puedeGestionarRutas(): true\l}"];
+      Ruta [label="{Ruta|#datos: recorrido|+coincide()\l+salidaDesde()\l+conEstado()\l+toJSON()\l}"];
+      Observacion [label="{Observacion|#datos: reporte|+revisar()\l+toJSON()\l}"];
+      Estudiante -> Usuario [arrowhead=empty];
+      Administrador -> Usuario [arrowhead=empty];
+      Observacion -> Usuario [style=dashed,label="owner",arrowhead=vee];
+      Observacion -> Ruta [style=dashed,label="routeId",arrowhead=vee];
+    }

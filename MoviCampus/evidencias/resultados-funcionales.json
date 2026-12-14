@@ -1,0 +1,50 @@
+{
+  "environment": "Node VM con adaptadores de DOM y almacenamiento; no es prueba humana ni navegador",
+  "executedAt": "2026-12-13T23:11:09.480Z",
+  "checks": [
+    {
+      "name": "Búsqueda por origen y destino devuelve 3 rutas activas",
+      "status": "PASS"
+    },
+    {
+      "name": "Filtro 18:25 devuelve MC-03 con salida 18:30",
+      "status": "PASS"
+    },
+    {
+      "name": "Filtro 23:59 no devuelve rutas",
+      "status": "PASS"
+    },
+    {
+      "name": "Error de cuota revierte la escritura y muestra un mensaje",
+      "status": "PASS"
+    },
+    {
+      "name": "Registro guarda una cuenta con sal y huella y sin contraseña en texto",
+      "status": "PASS"
+    },
+    {
+      "name": "No se admiten correos de prueba duplicados",
+      "status": "PASS"
+    },
+    {
+      "name": "Contraseña incorrecta no abre una sesión",
+      "status": "PASS"
+    },
+    {
+      "name": "Contraseña correcta recupera el mismo perfil local",
+      "status": "PASS"
+    },
+    {
+      "name": "Dos perfiles conservan favoritos independientes",
+      "status": "PASS"
+    },
+    {
+      "name": "Misma clave usa sales y huellas diferentes",
+      "status": "PASS"
+    },
+    {
+      "name": "Ruta inactiva se conserva pero no aparece en la búsqueda",
+      "status": "PASS"
+    }
+  ]
+}

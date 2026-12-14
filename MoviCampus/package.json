@@ -1,0 +1,13 @@
+{
+  "name": "movicampus-proyecto-software",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MVP académico de MoviCampus con programación orientada a objetos.",
+  "scripts": {
+    "start": "node scripts/serve.cjs",
+    "test": "node tests/run.cjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

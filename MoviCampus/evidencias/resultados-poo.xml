@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<testsuites>
+	<testcase name="POO01 - Ruta conserva copias independientes de los datos recibidos" time="0.002025" classname="test" file="/workspace/scratch/55d3385cab16/movicampus-proyecto-software/tests/poo.test.cjs"/>
+	<testcase name="POO02 - Origen y destino iguales se rechazan en el dominio" time="0.000608" classname="test" file="/workspace/scratch/55d3385cab16/movicampus-proyecto-software/tests/poo.test.cjs"/>
+	<testcase name="POO03 - La duración rechaza cero, fracciones y valores superiores a 480" time="0.000326" classname="test" file="/workspace/scratch/55d3385cab16/movicampus-proyecto-software/tests/poo.test.cjs"/>
+	<testcase name="POO04 - Una salida 24:00 no es una hora admitida" time="0.000238" classname="test" file="/workspace/scratch/55d3385cab16/movicampus-proyecto-software/tests/poo.test.cjs"/>
+	<testcase name="POO05 - Las paradas deben respetar los extremos del recorrido" time="0.000280" classname="test" file="/workspace/scratch/55d3385cab16/movicampus-proyecto-software/tests/poo.test.cjs"/>
+	<testcase name="POO06 - Las salidas se ordenan y se eliminan duplicados" time="0.001122" classname="test" file="/workspace/scratch/55d3385cab16/movicampus-proyecto-software/tests/poo.test.cjs"/>
+	<testcase name="POO07 - Estudiante y Administrador heredan de Usuario" time="0.000344" classname="test" file="/workspace/scratch/55d3385cab16/movicampus-proyecto-software/tests/poo.test.cjs"/>
+	<testcase name="POO08 - El mismo método de permisos responde según el tipo de usuario" time="0.000216" classname="test" file="/workspace/scratch/55d3385cab16/movicampus-proyecto-software/tests/poo.test.cjs"/>
+	<testcase name="POO09 - La búsqueda sin hora devuelve alternativas ordenadas por duración" time="0.001086" classname="test" file="/workspace/scratch/55d3385cab16/movicampus-proyecto-software/tests/poo.test.cjs"/>
+	<testcase name="POO10 - El límite horario es inclusivo para la salida 18:30" time="0.000744" classname="test" file="/workspace/scratch/55d3385cab16/movicampus-proyecto-software/tests/poo.test.cjs"/>
+	<testcase name="POO11 - Un horario sin alternativas produce una lista vacía" time="0.000353" classname="test" file="/workspace/scratch/55d3385cab16/movicampus-proyecto-software/tests/poo.test.cjs"/>
+	<testcase name="POO12 - Desactivar conserva el registro y lo retira de la consulta" time="0.031312" classname="test" file="/workspace/scratch/55d3385cab16/movicampus-proyecto-software/tests/poo.test.cjs"/>
+	<testcase name="POO13 - El favorito no se duplica al guardar dos veces" time="0.000332" classname="test" file="/workspace/scratch/55d3385cab16/movicampus-proyecto-software/tests/poo.test.cjs"/>
+	<testcase name="POO14 - Dos perfiles conservan conjuntos separados de favoritos" time="0.000172" classname="test" file="/workspace/scratch/55d3385cab16/movicampus-proyecto-software/tests/poo.test.cjs"/>
+	<testcase name="POO15 - Un invitado no puede registrar un favorito" time="0.000170" classname="test" file="/workspace/scratch/55d3385cab16/movicampus-proyecto-software/tests/poo.test.cjs"/>
+	<testcase name="POO16 - La observación conserva perfil, ruta y estado Pendiente" time="0.000418" classname="test" file="/workspace/scratch/55d3385cab16/movicampus-proyecto-software/tests/poo.test.cjs"/>
+	<testcase name="POO17 - Una descripción vacía o de más de 500 caracteres se rechaza" time="0.000161" classname="test" file="/workspace/scratch/55d3385cab16/movicampus-proyecto-software/tests/poo.test.cjs"/>
+	<testcase name="POO18 - Revisar una observación no cambia el horario de la ruta" time="0.000595" classname="test" file="/workspace/scratch/55d3385cab16/movicampus-proyecto-software/tests/poo.test.cjs"/>
+	<testcase name="POO19 - El perfil estudiante no puede revisar reportes" time="0.000318" classname="test" file="/workspace/scratch/55d3385cab16/movicampus-proyecto-software/tests/poo.test.cjs"/>
+	<testcase name="POO20 - Crear y editar conservan el identificador y dejan historial" time="0.001700" classname="test" file="/workspace/scratch/55d3385cab16/movicampus-proyecto-software/tests/poo.test.cjs"/>
+	<testcase name="POO21 - Un estudiante no puede crear rutas mediante el servicio" time="0.000148" classname="test" file="/workspace/scratch/55d3385cab16/movicampus-proyecto-software/tests/poo.test.cjs"/>
+	<testcase name="POO22 - Editar un identificador inexistente no crea una ruta" time="0.000124" classname="test" file="/workspace/scratch/55d3385cab16/movicampus-proyecto-software/tests/poo.test.cjs"/>
+	<testcase name="POO23 - La persistencia permite recuperar favoritos en otra instancia" time="0.001201" classname="test" file="/workspace/scratch/55d3385cab16/movicampus-proyecto-software/tests/poo.test.cjs"/>
+	<testcase name="POO24 - Una cuota agotada revierte rutas, historial y favoritos" time="0.000448" classname="test" file="/workspace/scratch/55d3385cab16/movicampus-proyecto-software/tests/poo.test.cjs"/>
+	<testcase name="POO25 - Los datos anteriores se recuperan bajo la misma clave" time="0.000155" classname="test" file="/workspace/scratch/55d3385cab16/movicampus-proyecto-software/tests/poo.test.cjs"/>
+	<testcase name="POO26 - Un JSON inválido permite iniciar con las rutas originales" time="0.000192" classname="test" file="/workspace/scratch/55d3385cab16/movicampus-proyecto-software/tests/poo.test.cjs"/>
+	<testcase name="POO27 - Los servicios siguen el estado actual después de reiniciar" time="0.000443" classname="test" file="/workspace/scratch/55d3385cab16/movicampus-proyecto-software/tests/poo.test.cjs"/>
+	<!-- tests 27 -->
+	<!-- suites 0 -->
+	<!-- pass 27 -->
+	<!-- fail 0 -->
+	<!-- cancelled 0 -->
+	<!-- skipped 0 -->
+	<!-- todo 0 -->
+	<!-- duration_ms 219.065006 -->
+</testsuites>

@@ -1,0 +1,72 @@
+{
+  "fecha": "2026-12-13T23:26:27.914Z",
+  "url": "https://movicampus-felipe-2026-4xdsm75iz-r9cxrpznxy-2841.vercel.app/",
+  "alcance": "Comprobación técnica asistida en Chrome; no prueba de usabilidad con estudiantes.",
+  "casos": [
+    {
+      "id": "B01",
+      "resultado": "PASS",
+      "observacion": "La versión POO abre y muestra el formulario principal."
+    },
+    {
+      "id": "B02",
+      "resultado": "PASS",
+      "observacion": "La búsqueda abierta devuelve tres rutas ordenadas por duración: 32, 35 y 40 minutos."
+    },
+    {
+      "id": "B03",
+      "resultado": "PASS",
+      "observacion": "Desde 18:25 queda MC-03, salida 18:30, llegada estimada 19:02."
+    },
+    {
+      "id": "B04",
+      "resultado": "PASS",
+      "observacion": "El filtro 18:25 y su resultado permanecen después de recargar."
+    },
+    {
+      "id": "B05",
+      "resultado": "PASS",
+      "observacion": "Guardar como invitado solicita perfil y retoma el guardado de MC-03 al elegir el estudiante de demostración."
+    },
+    {
+      "id": "B06",
+      "resultado": "PASS",
+      "observacion": "MC-03 sigue en Mis rutas después de recargar."
+    },
+    {
+      "id": "B07",
+      "resultado": "PASS",
+      "observacion": "El detalle mantiene la salida seleccionada, muestra paradas ordenadas y duración de 32 minutos."
+    },
+    {
+      "id": "B08",
+      "resultado": "PASS",
+      "observacion": "El reporte vacío muestra error y sitúa el foco en la descripción."
+    },
+    {
+      "id": "B09",
+      "resultado": "PASS",
+      "observacion": "OBS-001 se registra como Pendiente y permanece tras recargar Mis observaciones."
+    },
+    {
+      "id": "B10",
+      "resultado": "PASS",
+      "observacion": "El administrador crea MC-06 con dos paradas, salidas 06:30 y 07:30, duración 30 y fecha de registro."
+    },
+    {
+      "id": "B11",
+      "resultado": "PASS",
+      "observacion": "Desactivar solicita confirmación, conserva MC-06 como Inactiva y registra crear/desactivar con fecha en el historial."
+    },
+    {
+      "id": "B12",
+      "resultado": "PASS",
+      "observacion": "El administrador marca OBS-001 como Revisada y el estado se conserva tras recargar."
+    },
+    {
+      "id": "B13",
+      "resultado": "PASS",
+      "observacion": "Sector Oriente hacia Campus Central, sin filtro horario, devuelve cero resultados mientras MC-06 está inactiva."
+    }
+  ]
+}

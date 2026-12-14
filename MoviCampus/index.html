@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#006D62">
+  <meta name="description" content="MVP académico funcional de MoviCampus. Consulta rutas universitarias de ejemplo, revisa paradas y guarda favoritos.">
+  <title>MoviCampus · Movilidad universitaria</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="src/movicampus.js" defer></script>
+  <script src="credentials.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Saltar al contenido</a>
+  <div class="prototype-strip"><div class="container strip-inner"><span><b>MVP ACADÉMICO</b><span class="strip-detail"> · Rutas y horarios de ejemplo</span></span><a href="#guia">Guía visual</a></div></div>
+  <header class="site-header"><div class="container header-inner">
+    <a href="#inicio" class="brand" aria-label="MoviCampus, inicio"><span class="brand-symbol" aria-hidden="true">m<span>↗</span></span><span>Movi<span class="brand-accent">Campus</span><small>Movilidad universitaria</small></span></a>
+    <nav id="navigation" aria-label="Navegación principal"></nav>
+    <div id="account"></div>
+  </div></header>
+  <main id="main" class="container" tabindex="-1"></main>
+  <footer class="site-footer"><div class="container footer-inner"><span>MoviCampus <span class="muted">· Planee su recorrido con información clara.</span></span><span>Demostración sin conexión a operadores reales.</span><button class="text-button" id="reset-demo">Reiniciar demostración</button></div></footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <dialog id="confirm-dialog" aria-labelledby="dialog-title"><h2 id="dialog-title"></h2><p id="dialog-description"></p><div class="actions"><button class="button secondary" id="dialog-cancel">Cancelar</button><button class="button danger" id="dialog-confirm">Confirmar</button></div></dialog>
+  <noscript><div class="container notice">Active JavaScript para recorrer esta demostración. La estructura visual está definida en HTML y CSS.</div></noscript>
+</body>
+</html>
+
